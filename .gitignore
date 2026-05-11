@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+
+# Composer
+/vendor/
+
+# Local debug output
+/debug.log
+
+# Backups / local junk
+/proxy-backup/
+
+/vendor/*
+/storage/*
+composer.lock
+.htaccess
